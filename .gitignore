@@ -1,0 +1,12 @@
+# Backups and logs describe one person's PC
+*.log
+*-backup.json
+
+# Driver files belong to their makers
+*.cab
+*.cat
+*.inf
+*.sys
+*.dll
+*.bin
+*.dat

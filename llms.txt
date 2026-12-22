@@ -1,0 +1,21 @@
+# Wi-Fi Dropout Toolkit
+
+> An open-source agent skill that diagnoses and fixes Wi-Fi that keeps disconnecting on one Windows 10 or 11 PC while other devices work. It compares networks to find the failing part (adapter, driver, Windows, router or internet line), then makes changes that can be undone.
+
+Start with SKILL.md. The report script changes nothing. The network test can briefly disconnect Wi-Fi, so arrange a fallback network first. The power-saving and driver scripts need administrator approval.
+
+## Skill
+
+- [SKILL.md](https://raw.githubusercontent.com/comet-web/wifi-dropout-toolkit/main/skills/fix-wifi-dropouts/SKILL.md): the full workflow, how to read each result, and safety rules
+
+## Scripts
+
+- [Get-WifiReport.ps1](https://raw.githubusercontent.com/comet-web/wifi-dropout-toolkit/main/skills/fix-wifi-dropouts/scripts/Get-WifiReport.ps1): read-only report on the adapter, driver, power settings, nearby networks and logged failures
+- [Test-WifiNetwork.ps1](https://raw.githubusercontent.com/comet-web/wifi-dropout-toolkit/main/skills/fix-wifi-dropouts/scripts/Test-WifiNetwork.ps1): connects to a saved network and measures lost pings to the router and internet
+- [Set-WifiPowerSaving.ps1](https://raw.githubusercontent.com/comet-web/wifi-dropout-toolkit/main/skills/fix-wifi-dropouts/scripts/Set-WifiPowerSaving.ps1): turns off adapter and USB power saving, with undo
+- [Install-WifiDriver.ps1](https://raw.githubusercontent.com/comet-web/wifi-dropout-toolkit/main/skills/fix-wifi-dropouts/scripts/Install-WifiDriver.ps1): checks a driver's chip ID and signature, installs it, with undo
+
+## Optional
+
+- [README.md](https://raw.githubusercontent.com/comet-web/wifi-dropout-toolkit/main/README.md): what each test proves, and common questions
+- [AGENTS.md](https://raw.githubusercontent.com/comet-web/wifi-dropout-toolkit/main/AGENTS.md): rules for contributing

@@ -1,0 +1,12 @@
+{
+  "name": "wifi-dropout-toolkit",
+  "owner": { "name": "comet-web" },
+  "metadata": { "description": "Agent skill for fixing Wi-Fi dropouts on Windows." },
+  "plugins": [
+    {
+      "name": "wifi-dropout-toolkit",
+      "source": "./",
+      "description": "Diagnose and fix Wi-Fi that keeps disconnecting on one Windows PC while other devices work."
+    }
+  ]
+}

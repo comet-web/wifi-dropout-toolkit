@@ -1,0 +1,10 @@
+{
+  "name": "wifi-dropout-toolkit",
+  "version": "1.0.0",
+  "description": "Diagnose and fix Wi-Fi that keeps disconnecting on one Windows PC while other devices work.",
+  "author": { "name": "comet-web", "url": "https://github.com/comet-web" },
+  "homepage": "https://github.com/comet-web/wifi-dropout-toolkit",
+  "repository": "https://github.com/comet-web/wifi-dropout-toolkit",
+  "license": "MIT",
+  "keywords": ["wifi", "windows", "windows-11", "network-troubleshooting", "powershell", "usb-wifi", "driver", "agent-skill"]
+}
